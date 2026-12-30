@@ -23,7 +23,16 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/projects/";
           },
-        },{
+        },{id: "news-slotmatch-our-work-on-distilling-object-centric-representations-for-unsupervised-video-segmentation-has-been-accepted-at-wacv-2027",
+          title: 'SlotMatch, our work on distilling object-centric representations for unsupervised video segmentation, has been...',
+          description: "",
+          section: "News",},{id: "news-gave-a-talk-towards-object-centric-representation-for-multi-modal-large-language-models-at-the-pioneer-centre-for-ai-p1-last-fridays-talks-in-copenhagen-as-part-of-the-fine-grained-analysis-collaboratory",
+          title: 'Gave a talk, Towards object-centric representation for multi-modal large language models, at the...',
+          description: "",
+          section: "News",},{id: "news-our-lab-received-a-1m-dkk-grant-from-the-jli-foundation-for-research-in-contextual-abnormality-detection-i-m-leading-the-project-which-runs-until-november-2027-the-plan-is-a-public-dataset-a-context-dependent-abnormality-detection-algorithm-and-two-research-articles",
+          title: 'Our lab received a 1M DKK grant from the JLI Foundation for research...',
+          description: "",
+          section: "News",},{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
