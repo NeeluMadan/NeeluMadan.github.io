@@ -5,7 +5,7 @@ permalink: /
 subtitle: <a href='#'>Postdoctoral Researcher · Aalborg University, Denmark</a>
 profile:
   align: right
-  image: elephant.png
+  image: prof_pic.png
   image_circular: false # crops the image to make it circular
   more_info:
 
